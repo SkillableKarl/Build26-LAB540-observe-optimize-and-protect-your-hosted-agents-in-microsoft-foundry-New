@@ -47,8 +47,6 @@ Let's ask Copilot to help us recreate it before we begin optimization.
 >[!Hint] The **azd** tool is evolving rapidly which means we may still encounter errors or undocumented behaviors. That's okay. GitHub Copilot is equipped with the right context (via MCP servers) to figure out alternative ways to get the task completed. Just give it time to finish.
 
 
->[!Alert] If GitHub Copilot execution itself fails for any reason, raise your hand and ask a proctor for help.
-
 ---
 
 > ✅ **Success:** Copilot is in Agent mode, the Foundry MCP is enabled, the model
